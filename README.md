@@ -231,7 +231,7 @@ If `parking_data.json` or `revenue_data.json` is missing, unreadable, or corrupt
 ---
 
 ## Project Contributors
-* **[Member 1 Name]** — [@github-username](https://github.com/username)
-* **[Member 2 Name]** — [@github-username](https://github.com/username)
-* **[Member 3 Name]** — [@github-username](https://github.com/username)
-* **[Member 4 Name]** — [@github-username](https://github.com/username)
+* **[Member 1 Manalo, Ivan Niño C.]** — [@itsmeivann](https://github.com/itsmeivann)
+* **[Member 2 David, Christian Anjo A.]** — [@christiandavidstek](https://github.com/christiananjodavidstek)
+* **[Member 3 Facundo, Jhapz Whinzel M.]** — [@Jhapz1223](https://github.com/Jhapz1223)
+* **[Member 4 Jareño, Yilmaz Petrus O]** — [@25-00984-ghub](https://github.com/25-00984-ghub)
